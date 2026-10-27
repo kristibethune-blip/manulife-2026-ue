@@ -1158,3 +1158,10 @@ body.auth header .nav-tools a::before {
   content: ""; width: 24px; height: 24px; background: #fff;
   mask: var(--icon-bars) center / contain no-repeat; /* placeholder icon */
 }
+git clone https://github.com/kristibethune-blip/manulife-2026-ue.git
+cd manulife-2026-ue
+git checkout -b tax-faq-styling
+cat tax-faq.css >> styles/styles.css      # or paste it in
+git add styles/styles.css
+git commit -m "Add Manulife tax-season FAQ styling"
+git push -u origin tax-faq-styling
