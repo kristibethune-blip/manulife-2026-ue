@@ -20,4 +20,5 @@
   {
     "...": "../blocks/*/_*.json#/models"
   }
+  { "name": "Tax FAQ (accordion)", "value": "tax-faq" }
 ]
