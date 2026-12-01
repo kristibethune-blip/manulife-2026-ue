@@ -29,7 +29,7 @@
           "component": "multiselect",
           "name": "style",
           "label": "Style",
-          "options": [
+          "options": [{ "name": "Tax FAQ (accordion)", "value": "tax-faq" }]
             {
               "name": "Highlight",
               "value": "highlight"
