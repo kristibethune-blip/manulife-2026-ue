@@ -1,4 +1,5 @@
 import decorateDashboard from './dashboard.js';
+import decorateTaxFaq from './tax-faq.js';
 import {
   loadHeader,
   loadFooter,
@@ -122,6 +123,7 @@ export function decorateMain(main) {
   decorateBlocks(main);
   decorateButtons(main);
   decorateDashboard(main);
+  decorateTaxFaq(main);
 }
 
 /**
